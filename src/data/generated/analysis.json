@@ -1,0 +1,987 @@
+{
+ "kpi": {
+  "rows": 100000,
+  "revenue": 24833495.51,
+  "aov": 248.33,
+  "avg_qty": 5.01,
+  "avg_price": 55.07,
+  "avg_discount": 10.02,
+  "customers": 95215,
+  "repeat_customers": 4621,
+  "repeat_pct": 4.85,
+  "date_min": "2023-04-29 22:27:00",
+  "date_max": "2024-04-28 22:22:00"
+ },
+ "monthly": [
+  {
+   "Month_Year": "2023-04",
+   "orders": 264,
+   "revenue": 60840.79,
+   "units": 1240,
+   "avg_amount": 230.46,
+   "avg_qty": 4.7,
+   "avg_price": 54.01,
+   "share_pct": 0.24
+  },
+  {
+   "Month_Year": "2023-05",
+   "orders": 8388,
+   "revenue": 2099576.1,
+   "units": 42121,
+   "avg_amount": 250.31,
+   "avg_qty": 5.02,
+   "avg_price": 55.28,
+   "share_pct": 8.45
+  },
+  {
+   "Month_Year": "2023-06",
+   "orders": 8243,
+   "revenue": 2066364.82,
+   "units": 41630,
+   "avg_amount": 250.68,
+   "avg_qty": 5.05,
+   "avg_price": 55.07,
+   "share_pct": 8.32
+  },
+  {
+   "Month_Year": "2023-07",
+   "orders": 8597,
+   "revenue": 2132550.52,
+   "units": 43051,
+   "avg_amount": 248.06,
+   "avg_qty": 5.01,
+   "avg_price": 54.99,
+   "share_pct": 8.59
+  },
+  {
+   "Month_Year": "2023-08",
+   "orders": 8498,
+   "revenue": 2109352.65,
+   "units": 42588,
+   "avg_amount": 248.22,
+   "avg_qty": 5.01,
+   "avg_price": 54.97,
+   "share_pct": 8.49
+  },
+  {
+   "Month_Year": "2023-09",
+   "orders": 8181,
+   "revenue": 2050334.6,
+   "units": 41204,
+   "avg_amount": 250.62,
+   "avg_qty": 5.04,
+   "avg_price": 55.22,
+   "share_pct": 8.26
+  },
+  {
+   "Month_Year": "2023-10",
+   "orders": 8325,
+   "revenue": 2049450.7,
+   "units": 41284,
+   "avg_amount": 246.18,
+   "avg_qty": 4.96,
+   "avg_price": 55.41,
+   "share_pct": 8.25
+  },
+  {
+   "Month_Year": "2023-11",
+   "orders": 8298,
+   "revenue": 2051277.3,
+   "units": 41822,
+   "avg_amount": 247.2,
+   "avg_qty": 5.04,
+   "avg_price": 54.28,
+   "share_pct": 8.26
+  },
+  {
+   "Month_Year": "2023-12",
+   "orders": 8473,
+   "revenue": 2125651.07,
+   "units": 42656,
+   "avg_amount": 250.87,
+   "avg_qty": 5.03,
+   "avg_price": 55.34,
+   "share_pct": 8.56
+  },
+  {
+   "Month_Year": "2024-01",
+   "orders": 8543,
+   "revenue": 2128345.28,
+   "units": 42702,
+   "avg_amount": 249.13,
+   "avg_qty": 5.0,
+   "avg_price": 55.3,
+   "share_pct": 8.57
+  },
+  {
+   "Month_Year": "2024-02",
+   "orders": 8076,
+   "revenue": 1973154.12,
+   "units": 40105,
+   "avg_amount": 244.32,
+   "avg_qty": 4.97,
+   "avg_price": 54.79,
+   "share_pct": 7.95
+  },
+  {
+   "Month_Year": "2024-03",
+   "orders": 8457,
+   "revenue": 2108248.04,
+   "units": 42551,
+   "avg_amount": 249.29,
+   "avg_qty": 5.03,
+   "avg_price": 55.08,
+   "share_pct": 8.49
+  },
+  {
+   "Month_Year": "2024-04",
+   "orders": 7657,
+   "revenue": 1878349.53,
+   "units": 37975,
+   "avg_amount": 245.31,
+   "avg_qty": 4.96,
+   "avg_price": 55.1,
+   "share_pct": 7.56
+  }
+ ],
+ "category": [
+  {
+   "ProductCategory": "Books",
+   "orders": 25031,
+   "revenue": 6257837.04,
+   "units": 126047,
+   "avg_amount": 250.0,
+   "avg_qty": 5.04,
+   "avg_price": 55.1,
+   "share_pct": 25.2
+  },
+  {
+   "ProductCategory": "Clothing",
+   "orders": 25056,
+   "revenue": 6205502.35,
+   "units": 125044,
+   "avg_amount": 247.67,
+   "avg_qty": 4.99,
+   "avg_price": 55.13,
+   "share_pct": 24.99
+  },
+  {
+   "ProductCategory": "Electronics",
+   "orders": 24990,
+   "revenue": 6196734.76,
+   "units": 125347,
+   "avg_amount": 247.97,
+   "avg_qty": 5.02,
+   "avg_price": 54.96,
+   "share_pct": 24.95
+  },
+  {
+   "ProductCategory": "Home Decor",
+   "orders": 24923,
+   "revenue": 6173421.36,
+   "units": 124491,
+   "avg_amount": 247.7,
+   "avg_qty": 5.0,
+   "avg_price": 55.08,
+   "share_pct": 24.86
+  }
+ ],
+ "payment": [
+  {
+   "PaymentMethod": "Cash",
+   "orders": 25008,
+   "revenue": 6207205.95,
+   "units": 125223,
+   "avg_amount": 248.21,
+   "avg_qty": 5.01,
+   "avg_price": 55.08,
+   "share_pct": 25.0
+  },
+  {
+   "PaymentMethod": "Credit Card",
+   "orders": 25034,
+   "revenue": 6203537.87,
+   "units": 125040,
+   "avg_amount": 247.8,
+   "avg_qty": 4.99,
+   "avg_price": 55.11,
+   "share_pct": 24.98
+  },
+  {
+   "PaymentMethod": "Debit Card",
+   "orders": 24891,
+   "revenue": 6202998.85,
+   "units": 124918,
+   "avg_amount": 249.21,
+   "avg_qty": 5.02,
+   "avg_price": 55.24,
+   "share_pct": 24.98
+  },
+  {
+   "PaymentMethod": "PayPal",
+   "orders": 25067,
+   "revenue": 6219752.84,
+   "units": 125748,
+   "avg_amount": 248.13,
+   "avg_qty": 5.02,
+   "avg_price": 54.84,
+   "share_pct": 25.05
+  }
+ ],
+ "discount": [
+  {
+   "DiscountRange": "0-5%",
+   "orders": 24994,
+   "revenue": 6716113.72,
+   "units": 125200,
+   "avg_amount": 268.71,
+   "avg_qty": 5.01,
+   "avg_price": 55.09,
+   "share_pct": 27.04
+  },
+  {
+   "DiscountRange": "5-10%",
+   "orders": 24868,
+   "revenue": 6363390.77,
+   "units": 124936,
+   "avg_amount": 255.89,
+   "avg_qty": 5.02,
+   "avg_price": 55.02,
+   "share_pct": 25.62
+  },
+  {
+   "DiscountRange": "10-15%",
+   "orders": 25022,
+   "revenue": 6072474.27,
+   "units": 125554,
+   "avg_amount": 242.69,
+   "avg_qty": 5.02,
+   "avg_price": 55.2,
+   "share_pct": 24.45
+  },
+  {
+   "DiscountRange": "15-20%",
+   "orders": 25116,
+   "revenue": 5681516.74,
+   "units": 125239,
+   "avg_amount": 226.21,
+   "avg_qty": 4.99,
+   "avg_price": 54.96,
+   "share_pct": 22.88
+  }
+ ],
+ "correlations": {
+  "discount_vs_amount": -0.088,
+  "discount_vs_qty": -0.004,
+  "qty_vs_amount": 0.692,
+  "price_vs_amount": 0.636
+ },
+ "dayOfWeek": [
+  {
+   "Day": "Monday",
+   "orders": 14259,
+   "revenue": 3493463.02,
+   "units": 71205,
+   "avg_amount": 245.0,
+   "avg_qty": 4.99,
+   "avg_price": 54.61,
+   "share_pct": 14.07
+  },
+  {
+   "Day": "Tuesday",
+   "orders": 14212,
+   "revenue": 3529847.98,
+   "units": 70845,
+   "avg_amount": 248.37,
+   "avg_qty": 4.98,
+   "avg_price": 55.19,
+   "share_pct": 14.21
+  },
+  {
+   "Day": "Wednesday",
+   "orders": 14288,
+   "revenue": 3540644.81,
+   "units": 71321,
+   "avg_amount": 247.81,
+   "avg_qty": 4.99,
+   "avg_price": 55.26,
+   "share_pct": 14.26
+  },
+  {
+   "Day": "Thursday",
+   "orders": 14344,
+   "revenue": 3604946.27,
+   "units": 72497,
+   "avg_amount": 251.32,
+   "avg_qty": 5.05,
+   "avg_price": 55.24,
+   "share_pct": 14.52
+  },
+  {
+   "Day": "Friday",
+   "orders": 14252,
+   "revenue": 3547941.97,
+   "units": 71636,
+   "avg_amount": 248.94,
+   "avg_qty": 5.03,
+   "avg_price": 55.17,
+   "share_pct": 14.29
+  },
+  {
+   "Day": "Saturday",
+   "orders": 14354,
+   "revenue": 3581301.9,
+   "units": 71917,
+   "avg_amount": 249.5,
+   "avg_qty": 5.01,
+   "avg_price": 55.15,
+   "share_pct": 14.42
+  },
+  {
+   "Day": "Sunday",
+   "orders": 14291,
+   "revenue": 3535349.55,
+   "units": 71508,
+   "avg_amount": 247.38,
+   "avg_qty": 5.0,
+   "avg_price": 54.86,
+   "share_pct": 14.24
+  }
+ ],
+ "hour": [
+  {
+   "Hour": 0,
+   "orders": 4118,
+   "revenue": 1043570.7,
+   "units": 20723,
+   "avg_amount": 253.42,
+   "avg_qty": 5.03,
+   "avg_price": 55.58,
+   "share_pct": 4.2
+  },
+  {
+   "Hour": 1,
+   "orders": 4247,
+   "revenue": 1067015.12,
+   "units": 21394,
+   "avg_amount": 251.24,
+   "avg_qty": 5.04,
+   "avg_price": 55.4,
+   "share_pct": 4.3
+  },
+  {
+   "Hour": 2,
+   "orders": 4135,
+   "revenue": 1036084.69,
+   "units": 20822,
+   "avg_amount": 250.56,
+   "avg_qty": 5.04,
+   "avg_price": 55.42,
+   "share_pct": 4.17
+  },
+  {
+   "Hour": 3,
+   "orders": 4147,
+   "revenue": 1028816.19,
+   "units": 20578,
+   "avg_amount": 248.09,
+   "avg_qty": 4.96,
+   "avg_price": 55.16,
+   "share_pct": 4.14
+  },
+  {
+   "Hour": 4,
+   "orders": 4226,
+   "revenue": 1036634.78,
+   "units": 21002,
+   "avg_amount": 245.3,
+   "avg_qty": 4.97,
+   "avg_price": 54.9,
+   "share_pct": 4.17
+  },
+  {
+   "Hour": 5,
+   "orders": 4198,
+   "revenue": 1053060.82,
+   "units": 21189,
+   "avg_amount": 250.85,
+   "avg_qty": 5.05,
+   "avg_price": 55.49,
+   "share_pct": 4.24
+  },
+  {
+   "Hour": 6,
+   "orders": 4163,
+   "revenue": 1041149.26,
+   "units": 20791,
+   "avg_amount": 250.1,
+   "avg_qty": 4.99,
+   "avg_price": 55.59,
+   "share_pct": 4.19
+  },
+  {
+   "Hour": 7,
+   "orders": 4231,
+   "revenue": 1051865.21,
+   "units": 21303,
+   "avg_amount": 248.61,
+   "avg_qty": 5.03,
+   "avg_price": 54.82,
+   "share_pct": 4.24
+  },
+  {
+   "Hour": 8,
+   "orders": 4172,
+   "revenue": 1031464.61,
+   "units": 20882,
+   "avg_amount": 247.24,
+   "avg_qty": 5.01,
+   "avg_price": 54.63,
+   "share_pct": 4.15
+  },
+  {
+   "Hour": 9,
+   "orders": 4238,
+   "revenue": 1053649.63,
+   "units": 21262,
+   "avg_amount": 248.62,
+   "avg_qty": 5.02,
+   "avg_price": 54.96,
+   "share_pct": 4.24
+  },
+  {
+   "Hour": 10,
+   "orders": 4162,
+   "revenue": 1027157.52,
+   "units": 20740,
+   "avg_amount": 246.79,
+   "avg_qty": 4.98,
+   "avg_price": 55.12,
+   "share_pct": 4.14
+  },
+  {
+   "Hour": 11,
+   "orders": 4180,
+   "revenue": 1042295.83,
+   "units": 21107,
+   "avg_amount": 249.35,
+   "avg_qty": 5.05,
+   "avg_price": 54.98,
+   "share_pct": 4.2
+  },
+  {
+   "Hour": 12,
+   "orders": 4078,
+   "revenue": 1003044.08,
+   "units": 20486,
+   "avg_amount": 245.96,
+   "avg_qty": 5.02,
+   "avg_price": 54.52,
+   "share_pct": 4.04
+  },
+  {
+   "Hour": 13,
+   "orders": 4130,
+   "revenue": 1031290.8,
+   "units": 20758,
+   "avg_amount": 249.71,
+   "avg_qty": 5.03,
+   "avg_price": 55.23,
+   "share_pct": 4.15
+  },
+  {
+   "Hour": 14,
+   "orders": 4142,
+   "revenue": 1039908.8,
+   "units": 20903,
+   "avg_amount": 251.06,
+   "avg_qty": 5.05,
+   "avg_price": 55.26,
+   "share_pct": 4.19
+  },
+  {
+   "Hour": 15,
+   "orders": 4052,
+   "revenue": 990850.33,
+   "units": 20436,
+   "avg_amount": 244.53,
+   "avg_qty": 5.04,
+   "avg_price": 54.11,
+   "share_pct": 3.99
+  },
+  {
+   "Hour": 16,
+   "orders": 4210,
+   "revenue": 1051154.4,
+   "units": 21203,
+   "avg_amount": 249.68,
+   "avg_qty": 5.04,
+   "avg_price": 54.73,
+   "share_pct": 4.23
+  },
+  {
+   "Hour": 17,
+   "orders": 4186,
+   "revenue": 1049278.26,
+   "units": 20980,
+   "avg_amount": 250.66,
+   "avg_qty": 5.01,
+   "avg_price": 55.45,
+   "share_pct": 4.23
+  },
+  {
+   "Hour": 18,
+   "orders": 4184,
+   "revenue": 1013364.66,
+   "units": 20814,
+   "avg_amount": 242.2,
+   "avg_qty": 4.97,
+   "avg_price": 54.56,
+   "share_pct": 4.08
+  },
+  {
+   "Hour": 19,
+   "orders": 4283,
+   "revenue": 1047779.07,
+   "units": 21054,
+   "avg_amount": 244.64,
+   "avg_qty": 4.92,
+   "avg_price": 55.05,
+   "share_pct": 4.22
+  },
+  {
+   "Hour": 20,
+   "orders": 4194,
+   "revenue": 1040886.04,
+   "units": 20856,
+   "avg_amount": 248.18,
+   "avg_qty": 4.97,
+   "avg_price": 55.36,
+   "share_pct": 4.19
+  },
+  {
+   "Hour": 21,
+   "orders": 4188,
+   "revenue": 1035116.88,
+   "units": 20975,
+   "avg_amount": 247.16,
+   "avg_qty": 5.01,
+   "avg_price": 54.84,
+   "share_pct": 4.17
+  },
+  {
+   "Hour": 22,
+   "orders": 4008,
+   "revenue": 994638.75,
+   "units": 19959,
+   "avg_amount": 248.16,
+   "avg_qty": 4.98,
+   "avg_price": 55.34,
+   "share_pct": 4.01
+  },
+  {
+   "Hour": 23,
+   "orders": 4128,
+   "revenue": 1023419.1,
+   "units": 20712,
+   "avg_amount": 247.92,
+   "avg_qty": 5.02,
+   "avg_price": 55.12,
+   "share_pct": 4.12
+  }
+ ],
+ "histogram": {
+  "edges": [
+   8.27,
+   30.47,
+   52.67,
+   74.86,
+   97.06,
+   119.26,
+   141.45,
+   163.65,
+   185.85,
+   208.04,
+   230.24,
+   252.44,
+   274.63,
+   296.83,
+   319.03,
+   341.22,
+   363.42,
+   385.62,
+   407.81,
+   430.01,
+   452.21,
+   474.4,
+   496.6,
+   518.8,
+   540.99,
+   563.19,
+   585.39,
+   607.58,
+   629.78,
+   651.98,
+   674.17,
+   696.37,
+   718.57,
+   740.76,
+   762.96,
+   785.16,
+   807.35,
+   829.55,
+   851.75,
+   873.94,
+   896.14
+  ],
+  "counts": [
+   3993,
+   6501,
+   7633,
+   7417,
+   5575,
+   5538,
+   5582,
+   4901,
+   4265,
+   3980,
+   4012,
+   3670,
+   3205,
+   3105,
+   2991,
+   2794,
+   2532,
+   2329,
+   2220,
+   2031,
+   1919,
+   1659,
+   1595,
+   1460,
+   1345,
+   1207,
+   1103,
+   956,
+   855,
+   734,
+   633,
+   588,
+   457,
+   372,
+   310,
+   180,
+   148,
+   98,
+   68,
+   39
+  ]
+ },
+ "categoryQuartiles": [
+  {
+   "ProductCategory": "Books",
+   "q1": 95.67,
+   "median": 202.07,
+   "q3": 364.35
+  },
+  {
+   "ProductCategory": "Clothing",
+   "q1": 94.45,
+   "median": 199.55,
+   "q3": 361.88
+  },
+  {
+   "ProductCategory": "Electronics",
+   "q1": 94.56,
+   "median": 199.81,
+   "q3": 362.29
+  },
+  {
+   "ProductCategory": "Home Decor",
+   "q1": 95.91,
+   "median": 200.06,
+   "q3": 360.29
+  }
+ ],
+ "customerFrequency": [
+  {
+   "orders": 1,
+   "customers": 90594
+  },
+  {
+   "orders": 2,
+   "customers": 4460
+  },
+  {
+   "orders": 3,
+   "customers": 158
+  },
+  {
+   "orders": 4,
+   "customers": 3
+  }
+ ],
+ "topCustomers": [
+  {
+   "CustomerID": 32895,
+   "orders": 3,
+   "spend": 2002.07
+  },
+  {
+   "CustomerID": 796166,
+   "orders": 3,
+   "spend": 1647.52
+  },
+  {
+   "CustomerID": 980072,
+   "orders": 3,
+   "spend": 1636.2
+  },
+  {
+   "CustomerID": 340516,
+   "orders": 4,
+   "spend": 1604.86
+  },
+  {
+   "CustomerID": 392763,
+   "orders": 3,
+   "spend": 1587.41
+  },
+  {
+   "CustomerID": 107574,
+   "orders": 2,
+   "spend": 1574.77
+  },
+  {
+   "CustomerID": 903169,
+   "orders": 2,
+   "spend": 1563.85
+  },
+  {
+   "CustomerID": 780013,
+   "orders": 2,
+   "spend": 1519.19
+  },
+  {
+   "CustomerID": 823783,
+   "orders": 3,
+   "spend": 1441.33
+  },
+  {
+   "CustomerID": 159085,
+   "orders": 3,
+   "spend": 1430.49
+  }
+ ],
+ "rfmSegments": [
+  {
+   "segment": "Active High-Value",
+   "customers": 24081,
+   "avg_spend": 423.48,
+   "avg_orders": 1.13
+  },
+  {
+   "segment": "At-Risk High-Value",
+   "customers": 23526,
+   "avg_spend": 408.37,
+   "avg_orders": 1.04
+  },
+  {
+   "segment": "Dormant Low-Value",
+   "customers": 24081,
+   "avg_spend": 105.27,
+   "avg_orders": 1.01
+  },
+  {
+   "segment": "Recent Low-Value",
+   "customers": 23527,
+   "avg_spend": 105.97,
+   "avg_orders": 1.02
+  }
+ ],
+ "states": {
+  "unmatched_rows": 0,
+  "top": [
+   {
+    "State": "AA",
+    "orders": 3594,
+    "revenue": 913936.81,
+    "units": 18047,
+    "avg_amount": 254.3,
+    "avg_qty": 5.02,
+    "avg_price": 55.85,
+    "share_pct": 3.68
+   },
+   {
+    "State": "AE",
+    "orders": 3681,
+    "revenue": 898834.79,
+    "units": 18312,
+    "avg_amount": 244.18,
+    "avg_qty": 4.97,
+    "avg_price": 54.77,
+    "share_pct": 3.62
+   },
+   {
+    "State": "AP",
+    "orders": 3531,
+    "revenue": 880946.91,
+    "units": 17818,
+    "avg_amount": 249.49,
+    "avg_qty": 5.05,
+    "avg_price": 54.49,
+    "share_pct": 3.55
+   },
+   {
+    "State": "MH",
+    "orders": 1579,
+    "revenue": 403258.89,
+    "units": 8045,
+    "avg_amount": 255.39,
+    "avg_qty": 5.09,
+    "avg_price": 55.17,
+    "share_pct": 1.62
+   },
+   {
+    "State": "ME",
+    "orders": 1584,
+    "revenue": 400060.79,
+    "units": 8019,
+    "avg_amount": 252.56,
+    "avg_qty": 5.06,
+    "avg_price": 55.56,
+    "share_pct": 1.61
+   },
+   {
+    "State": "AR",
+    "orders": 1546,
+    "revenue": 393846.36,
+    "units": 7868,
+    "avg_amount": 254.75,
+    "avg_qty": 5.09,
+    "avg_price": 55.87,
+    "share_pct": 1.59
+   },
+   {
+    "State": "TX",
+    "orders": 1519,
+    "revenue": 392307.76,
+    "units": 7922,
+    "avg_amount": 258.27,
+    "avg_qty": 5.22,
+    "avg_price": 54.46,
+    "share_pct": 1.58
+   },
+   {
+    "State": "OR",
+    "orders": 1582,
+    "revenue": 392179.25,
+    "units": 8053,
+    "avg_amount": 247.9,
+    "avg_qty": 5.09,
+    "avg_price": 54.09,
+    "share_pct": 1.58
+   },
+   {
+    "State": "IL",
+    "orders": 1528,
+    "revenue": 390382.02,
+    "units": 7772,
+    "avg_amount": 255.49,
+    "avg_qty": 5.09,
+    "avg_price": 55.72,
+    "share_pct": 1.57
+   },
+   {
+    "State": "SD",
+    "orders": 1530,
+    "revenue": 389232.15,
+    "units": 7673,
+    "avg_amount": 254.4,
+    "avg_qty": 5.02,
+    "avg_price": 55.55,
+    "share_pct": 1.57
+   },
+   {
+    "State": "IN",
+    "orders": 1569,
+    "revenue": 387954.65,
+    "units": 8063,
+    "avg_amount": 247.26,
+    "avg_qty": 5.14,
+    "avg_price": 54.22,
+    "share_pct": 1.56
+   },
+   {
+    "State": "SC",
+    "orders": 1556,
+    "revenue": 387669.86,
+    "units": 7722,
+    "avg_amount": 249.15,
+    "avg_qty": 4.96,
+    "avg_price": 55.55,
+    "share_pct": 1.56
+   },
+   {
+    "State": "MT",
+    "orders": 1575,
+    "revenue": 387203.24,
+    "units": 7949,
+    "avg_amount": 245.84,
+    "avg_qty": 5.05,
+    "avg_price": 54.15,
+    "share_pct": 1.56
+   },
+   {
+    "State": "NY",
+    "orders": 1520,
+    "revenue": 386223.36,
+    "units": 7686,
+    "avg_amount": 254.09,
+    "avg_qty": 5.06,
+    "avg_price": 55.83,
+    "share_pct": 1.56
+   },
+   {
+    "State": "AZ",
+    "orders": 1520,
+    "revenue": 385888.21,
+    "units": 7728,
+    "avg_amount": 253.87,
+    "avg_qty": 5.08,
+    "avg_price": 55.33,
+    "share_pct": 1.55
+   }
+  ]
+ },
+ "paymentByCategory": [
+  {
+   "ProductCategory": "Books",
+   "Cash": 24.94,
+   "Credit Card": 24.99,
+   "Debit Card": 24.73,
+   "PayPal": 25.33
+  },
+  {
+   "ProductCategory": "Clothing",
+   "Cash": 25.06,
+   "Credit Card": 25.32,
+   "Debit Card": 24.54,
+   "PayPal": 25.08
+  },
+  {
+   "ProductCategory": "Electronics",
+   "Cash": 25.14,
+   "Credit Card": 25.19,
+   "Debit Card": 24.97,
+   "PayPal": 24.7
+  },
+  {
+   "ProductCategory": "Home Decor",
+   "Cash": 24.9,
+   "Credit Card": 24.63,
+   "Debit Card": 25.33,
+   "PayPal": 25.15
+  }
+ ]
+}

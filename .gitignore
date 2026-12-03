@@ -1,0 +1,14 @@
+# Dependencies (JANGAN PERNAH DI-UPLOAD, RATUSAN MB)
+node_modules/
+
+# Hasil Build Vite (Bikin repo berat & gak perlu)
+dist/
+
+# Environment Variables
+.env
+.env.local
+
+# File Sampah
+.DS_Store
+*.log
+.vscode/
