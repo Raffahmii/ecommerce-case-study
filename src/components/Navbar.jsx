@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { ExternalLink } from 'lucide-react'
 import { motion } from 'motion/react'
 import { site } from '../data/site'
+import { useActiveSection } from '../hooks/useActiveSection'
 
 const anchors = [
   { id: 'overview',  label: 'Overview' },
@@ -10,12 +11,13 @@ const anchors = [
   { id: 'insight',   label: 'Insight' },
   { id: 'bukti',     label: 'Bukti' },
 ]
+const SECTION_IDS = anchors.map((a) => a.id)
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
-  const [active, setActive] = useState('overview')
   const { pathname } = useLocation()
   const onHome = pathname === '/'
+  const active = useActiveSection(SECTION_IDS, onHome)
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20)
@@ -24,35 +26,15 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  // Track active section
-  useEffect(() => {
-    if (!onHome) return
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) setActive(e.target.id)
-        })
-      },
-      { rootMargin: '-40% 0px -50% 0px', threshold: 0 }
-    )
-    anchors.forEach((a) => {
-      const el = document.getElementById(a.id)
-      if (el) observer.observe(el)
-    })
-    return () => observer.disconnect()
-  }, [onHome])
-
-  const anchorHref = (id) => (onHome ? `#${id}` : `/#${id}`)
-
   return (
-    // TAMBAHKAN hidden md:block DI SINI BIAR HILANG DI MOBILE
     <header
-      className={`hidden md:block fixed top-0 inset-x-0 z-40 transition-all duration-300 ${
+      className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 ${
         scrolled
           ? 'bg-white/80 backdrop-blur-xl border-b border-line shadow-[0_1px_0_rgba(31,66,48,0.04)]'
           : 'bg-transparent'
       }`}
     >
+      {/* Gradient border bawah saat scroll */}
       <div
         aria-hidden
         className={`absolute bottom-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-brand-300 to-transparent transition-opacity duration-300 ${
@@ -61,11 +43,13 @@ export default function Navbar() {
       />
 
       <nav className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+        {/* Logo */}
         <Link
           to="/"
           aria-label={`${site.name} — beranda`}
           className="group relative flex items-center"
         >
+          {/* Pulse ring */}
           <motion.span
             aria-hidden
             className="absolute inset-0 rounded-xl bg-brand-400/30"
@@ -82,13 +66,14 @@ export default function Navbar() {
           </motion.span>
         </Link>
 
+        {/* Anchor desktop — pill aktif */}
         <div className="hidden md:flex items-center gap-1 relative">
           {anchors.map((a) => {
             const isActive = onHome && active === a.id
             return (
-              <a
+              <Link
                 key={a.id}
-                href={anchorHref(a.id)}
+                to={{ pathname: '/', hash: `#${a.id}` }}
                 className={`relative px-4 py-2 text-sm rounded-lg transition-colors ${
                   isActive
                     ? 'text-brand-800 font-medium'
@@ -103,22 +88,26 @@ export default function Navbar() {
                   />
                 )}
                 {a.label}
-              </a>
+              </Link>
             )
           })}
         </div>
 
+        {/* Tombol kanan desktop */}
         <motion.a
           href={site.mainPortfolioUrl}
           target="_blank"
           rel="noreferrer noopener"
           whileHover={{ y: -1 }}
           whileTap={{ y: 0 }}
-          className="hidden md:inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-brand-700 to-brand-800 hover:from-brand-800 hover:to-brand-900 text-white text-sm font-medium px-4 py-2 shadow-sm hover:shadow-md transition-all"
+          className="group hidden md:inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-brand-700 to-brand-800 hover:from-brand-800 hover:to-brand-900 text-white text-sm font-medium px-4 py-2 shadow-sm hover:shadow-md transition-all"
         >
           Portfolio Utama
           <ExternalLink size={14} className="transition-transform group-hover:translate-x-0.5" />
         </motion.a>
+
+        {/* Placeholder mobile */}
+        <div className="md:hidden w-10 h-10" aria-hidden />
       </nav>
     </header>
   )

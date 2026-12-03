@@ -1,8 +1,10 @@
 import { useLocation, useNavigate } from 'react-router-dom'
 import { Home, BarChart3, Lightbulb, FolderOpen, User } from 'lucide-react'
 import { site } from '../data/site'
+import { useActiveSection } from '../hooks/useActiveSection'
 
 const SUB_PAGES = ['/sql', '/excel', '/notebooks', '/data']
+const SECTION_IDS = ['overview', 'analisis', 'insight', 'bukti']
 
 const items = [
   { label: 'Home',      icon: Home,       anchor: 'overview' },
@@ -13,37 +15,18 @@ const items = [
 ]
 
 export default function BottomNav() {
-  const { pathname, hash } = useLocation()
+  const { pathname } = useLocation()
   const navigate = useNavigate()
-  
-  const handleNav = (item) => {
-    if (item.external) return
-    
-    // Kalau lagi gak di home, balik ke home dulu bawa hash-nya
-    if (pathname !== '/') {
-      navigate(`/#${item.anchor}`)
-    } else {
-      // Kalau udah di home, scroll smooth ke section
-      const el = document.getElementById(item.anchor)
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth' })
-        // Update hash di URL tanpa reload
-        window.history.replaceState(null, '', `#${item.anchor}`)
-      }
-    }
-  }
+  const onHome = pathname === '/'
+  const activeSection = useActiveSection(SECTION_IDS, onHome)
+
+  // ScrollManager yang mengurus scroll ke #anchor (termasuk saat pindah dari sub-halaman)
+  const handleNav = (item) => navigate({ pathname: '/', hash: `#${item.anchor}` })
 
   const checkActive = (item) => {
     if (item.external) return false
-    // Cek kalau lagi di sub-halaman (misal /sql) dan klik "Bukti"
-    if (item.matchPrefix && item.matchPrefix.some((p) => pathname.startsWith(p))) {
-      return true
-    }
-    // Cek kalau lagi di Home dan hash cocok
-    if (pathname === '/' && (hash === `#${item.anchor}` || (!hash && item.anchor === 'overview'))) {
-      return true
-    }
-    return false
+    if (item.matchPrefix?.some((p) => pathname.startsWith(p))) return true
+    return onHome && activeSection === item.anchor
   }
 
   return (
@@ -58,11 +41,9 @@ export default function BottomNav() {
 
           const content = (
             <div className="relative flex flex-col items-center justify-center w-full h-full gap-1 group">
-              {/* Indikator Garis Atas */}
               {isActive && (
                 <span className="absolute top-0 w-8 h-0.5 bg-brand-600 rounded-b-full shadow-[0_0_8px_rgba(63,138,95,0.8)]" />
               )}
-              
               <Icon
                 size={20}
                 strokeWidth={isActive ? 2.5 : 2}
@@ -70,7 +51,6 @@ export default function BottomNav() {
                   isActive ? 'text-brand-700 -translate-y-0.5' : 'text-muted group-hover:text-brand-500'
                 }`}
               />
-              
               <span
                 className={`text-[10px] transition-colors ${
                   isActive ? 'text-brand-800 font-bold' : 'text-muted font-medium'
